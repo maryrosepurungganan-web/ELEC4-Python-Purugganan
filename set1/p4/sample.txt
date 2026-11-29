@@ -1,0 +1,1 @@
+Hello! I am Mary Rose A. Purungganan. This is my sample file for Python exception handling.
