@@ -1,0 +1,5 @@
+1001|Jasmine Mendoza|BSIT 4C|94.00
+1002|Patrick Ramos|BSIT 4C|89.00
+1003|nicole flores|BSIT 4C|98.00
+1004|Adrian Villanueva|BSIT 4C|87.00
+1005|Samantha Reyes|BSIT 4C|92.00

@@ -204,3 +204,189 @@ Use `sample.txt` to test successful file reading.
 **MARY ROSE A. PURUGGANAN**
 
 IV-BSIT C
+
+
+---
+
+# Set 2 - Python Programming Activities
+
+**Full Name:** Mary Rose A. Purugganan  
+**Section:** IV-BSIT C  
+**Course:** ELEC 4 - Python Programming
+
+## Set 2 Activities
+
+| Activity | Description | Folder |
+|---|---|---|
+| P5 | Student Information File System | [View P5](set2/p5) |
+| P6 | Recursion Toolkit | [View P6](set2/p6) |
+| P7 | Student Management System with Classes | [View P7](set2/p7) |
+| P8 | Inheritance and Polymorphism | [View P8](set2/p8) |
+
+---
+
+## P5 - Student Information File System
+
+This program manages student information using file
+reading, writing, appending, and exception handling.
+Student records are stored permanently in students.txt.
+
+### How to Run
+
+```bash
+python set2/p5/p5_file_system.py
+```
+
+### Features
+
+- Add student records
+- Display all students
+- Search students by ID
+- Update student information
+- Save and load records
+- Handle invalid input
+
+### Screenshots
+
+**Add Students**
+
+![Add Students](set2/p5/screenshots/01_add_students.png)
+
+**Display Students**
+
+![Display Students](set2/p5/screenshots/02_display_students.png)
+
+**Saved Records**
+
+![Saved Records](set2/p5/screenshots/03_saved_records.png)
+
+**Reopened Records**
+
+![Reopened Records](set2/p5/screenshots/04_reopened_records.png)
+
+**Search Student**
+
+![Search Student](set2/p5/screenshots/05_search_student.png)
+
+**Update Student**
+
+![Update Student](set2/p5/screenshots/06_update_student.png)
+
+**Invalid Input**
+
+![Invalid Input](set2/p5/screenshots/07_invalid_input.png)
+
+[View Student Records](set2/p5/students.txt)
+
+---
+
+## P6 - Recursion Toolkit
+
+This program demonstrates recursive functions using
+base cases and recursive calls.
+
+### How to Run
+
+```bash
+python set2/p6/p6_recursion.py
+```
+
+### Features
+
+- Factorial
+- Fibonacci sequence
+- Sum of numbers
+- Recursive search
+- Input validation
+
+### Screenshots
+
+**Factorial**
+
+![Factorial](set2/p6/screenshots/01_factorial.png)
+
+**Fibonacci**
+
+![Fibonacci](set2/p6/screenshots/02_fibonacci.png)
+
+**Sum of Numbers**
+
+![Sum of Numbers](set2/p6/screenshots/03_sum_numbers.png)
+
+**Recursive Search - Found**
+
+![Search Found](set2/p6/screenshots/04_search_found.png)
+
+**Recursive Search - Not Found**
+
+![Search Not Found](set2/p6/screenshots/05_search_not_found.png)
+
+**Invalid Input**
+
+![Invalid Input](set2/p6/screenshots/06_invalid_input.png)
+
+---
+
+## P7 - Student Management System with Classes
+
+This program demonstrates object-oriented programming
+using Student, Subject, and Section classes. It also
+uses private attributes, getter and setter methods,
+and grade validation.
+
+### How to Run
+
+```bash
+python set2/p7/p7_classes.py
+```
+
+### Screenshots
+
+**Original Student Records**
+
+![Original Records](set2/p7/screenshots/01_original_records.png)
+
+**Update and Grade Validation**
+
+![Update and Validation](set2/p7/screenshots/02_update_and_validation.png)
+
+**Updated Student Records**
+
+![Updated Records](set2/p7/screenshots/03_updated_records.png)
+
+---
+
+## P8 - Inheritance and Polymorphism
+
+This program demonstrates inheritance using Person
+as the parent class and Student and Teacher as the
+child classes. It also demonstrates method overriding,
+super(), and polymorphism.
+
+### How to Run
+
+```bash
+python set2/p8/p8_inheritance.py
+```
+
+### Screenshot
+
+![Inheritance and Polymorphism](set2/p8/screenshots/01_inheritance_polymorphism.png)
+
+---
+
+## Technologies Used
+
+- Python
+- Visual Studio Code
+- Git
+- GitHub
+
+## Learning Reference
+
+[Python Full Course for Free - Bro Code](https://www.youtube.com/watch?v=ix9cRaBkVe0)
+
+## Author
+
+**Mary Rose A. Purugganan**  
+IV-BSIT C
